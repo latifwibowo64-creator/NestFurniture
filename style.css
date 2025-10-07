@@ -1,0 +1,197 @@
+* {
+  padding: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  background-color: #ecc56b;
+  flex-direction: column;
+}
+
+.tag {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+}
+
+.tag :hover {
+  transform: scale(1.05);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 13px;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+.button-view {
+  border: none;
+  padding: 20px;
+  border-radius: 30px;
+  margin-left: 80px;
+  width: 30%;
+  margin-top: 70px;
+  background-color: #ff8906;
+  color: white;
+  font-size: 17px;
+}
+
+.button-shop {
+  border: none;
+  padding: 20px;
+  border-radius: 30px;
+  margin-left: 70px;
+  width: 30%;
+  margin-top: 70px;
+  background-color: #ff8906;
+  color: white;
+  font-size: 17px;
+}
+
+.button-shop:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.button-view:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  text-shadow: white;
+}
+
+.bar {
+  border-radius: 60px;
+  border: none;
+  padding: 15px 32px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  cursor: text;
+  width: 600px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.halsatu {
+  background-image: url("mid-century-modern-living-room-interior-design-with-monstera-tree.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 900px;
+}
+
+.hal2 {
+  height: 500px;
+  background-color: gray;
+}
+
+.tombol2 {
+  margin-top: 10px;
+  margin-left: 30px;
+}
+
+.text h1 {
+  font-size: 100px;
+  line-height: 1.5;
+  max-width: 350px;
+  color: white;
+  padding-left: 10px;
+}
+
+.desc {
+  font-size: 30px;
+  color: rgb(238, 242, 241);
+  padding-left: 350px;
+}
+
+.image1 {
+  width: 9%;
+  position: fixed;
+}
+
+.p {
+  text-align: center;
+}
+
+.kategori {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.kategori a {
+  background-color: #ff8906;
+}
+
+.kategori a:hover {
+  transform: scale(1.05);
+  background-color: #7f5af0;
+}
+.gambar-gambar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 20px;
+}
+.gambarrooms,
+.bedroom,
+.livingroom {
+  text-align: center;
+  flex: 1;
+  max-width: 9400px;
+}
+
+.gambarrooms img,
+.bedroom img,
+.livingroom img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.gambarrooms img:hover {
+  transform: scale(1.05);
+}
+.bedroom img:hover {
+  transform: scale(1.05);
+}
+.gambar-livingroom img:hover {
+  transform: scale(1.05);
+}
+. @media screen and (min-width: 481px) and (max-width: 768px) {
+  .halsatu {
+    height: 80vh;
+  }
+  .text1 {
+    font-size: 60px;
+    max-width: 80%;
+  }
+  .desc {
+    font-size: 20px;
+  }
+  .button-view {
+    width: 20%;
+    margin: 10px 20px;
+  }
+  .hal2 {
+    height: 80vh;
+  }
+  .button-shop {
+    size: 80%;
+    display: inline-block;
+  }
+  .button-view {
+    size: 80%;
+    display: inline-block;
+  }
+}
